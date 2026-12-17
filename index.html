@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BioLine — NEET Biology NCERT + PYQ</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#18233b;--text:#eef3ff;--muted:#a9b6d0;--line:#293653;--accent:#8b9cff;--good:#38c98a;--bad:#ff7185}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1020,#101a2c);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:22px max(18px,calc((100% - 1100px)/2));border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-size:22px;font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}.sub{color:var(--muted);font-size:12px}
+.wrap{max-width:1100px;margin:24px auto;padding:0 18px}.grid{display:grid;grid-template-columns:260px 1fr;gap:18px}
+.card{background:rgba(18,26,46,.96);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 10px 35px #0002}
+h1,h2,h3,p{margin-top:0}h1{font-size:27px;margin-bottom:5px}h2{font-size:18px}h3{font-size:15px}
+.muted{color:var(--muted)}.pill{display:inline-block;padding:4px 9px;border-radius:99px;background:#202d4b;color:#cbd5ff;font-size:11px;font-weight:700}
+button,select,input{font:inherit}button{border:0;border-radius:10px;padding:10px 14px;background:var(--accent);color:#10162a;font-weight:750;cursor:pointer}
+button.secondary{background:#263451;color:var(--text);border:1px solid var(--line)}button:disabled{opacity:.45;cursor:not-allowed}
+select,input{width:100%;background:#0e1729;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px}
+.nav button{display:block;width:100%;text-align:left;margin:7px 0;background:transparent;color:var(--muted);border:1px solid transparent}.nav button.active,.nav button:hover{background:var(--panel2);border-color:var(--line);color:var(--text)}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stat{background:#0e1729;padding:12px;border-radius:12px;border:1px solid var(--line)}.stat strong{font-size:22px;display:block}.stat small{color:var(--muted)}
+.qtop{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.question{font-size:18px;font-weight:700;margin:18px 0}
+.option{display:flex;gap:10px;align-items:center;padding:12px;margin:9px 0;border:1px solid var(--line);border-radius:11px;background:#0e1729;cursor:pointer}
+.option input{width:auto;accent-color:var(--accent)}.option.correct{border-color:var(--good);background:#123329}.option.wrong{border-color:var(--bad);background:#351c2b}
+.feedback{margin-top:16px;padding:15px;border-radius:12px;background:#0e1729;border:1px solid var(--line)}.feedback.good{border-color:#287c5b}.feedback.bad{border-color:#8b3d50}
+.ref{border-left:3px solid var(--accent);padding:9px 12px;background:#17223a;border-radius:0 9px 9px 0;margin:10px 0}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.hidden{display:none!important}.small{font-size:12px}.listitem{padding:12px;border:1px solid var(--line);border-radius:10px;margin:8px 0;background:#0e1729}
+footer{max-width:1100px;margin:20px auto;padding:0 18px 28px;color:var(--muted);font-size:12px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.nav{display:grid;grid-template-columns:repeat(2,1fr);gap:4px}.nav button{margin:0}.statrow{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">Bio<span>Line</span> <span class="pill">NEET BIOLOGY</span></div><div class="sub">NCERT-first learning • PYQ practice • mistake revision</div></div><div class="pill">Class XI + XII</div></header>
+<div class="wrap">
+  <div style="margin-bottom:18px"><h1>Learn every question from NCERT.</h1><div class="muted">Choose an answer, check it, then study the linked NCERT reference—whether you were right or wrong.</div></div>
+  <div class="statrow">
+    <div class="stat"><strong id="attempts">0</strong><small>Attempts</small></div>
+    <div class="stat"><strong id="accuracy">—</strong><small>Accuracy</small></div>
+    <div class="stat"><strong id="mistakeCount">0</strong><small>Saved mistakes</small></div>
+  </div>
+  <div class="grid">
+    <aside class="card">
+      <h2>Study menu</h2>
+      <div class="nav">
+        <button class="active" data-view="practice">✦ Practice questions</button>
+        <button data-view="mistakes">↻ Mistake notebook</button>
+        <button data-view="progress">▤ My progress</button>
+      </div>
+      <hr style="border:0;border-top:1px solid var(--line);margin:17px 0">
+      <label class="small muted" for="chapter">Filter by chapter</label>
+      <select id="chapter" style="margin-top:7px">
+        <option value="All">All demo chapters</option>
+        <option>Biological Classification</option>
+        <option>Cell: The Unit of Life</option>
+        <option>Plant Kingdom</option>
+        <option>Human Reproduction</option>
+      </select>
+      <p class="small muted" style="margin:14px 0 0">Demo content is included to test the website flow. Full NCERT text and verified PYQ bank can be added from authorised/source files.</p>
+    </aside>
+    <main class="card">
+      <section id="practiceView">
+        <div class="qtop"><span class="pill" id="subjectTag">Class XI • Biological Classification</span><span class="muted small" id="qnum">Demo question 1</span></div>
+        <div class="question" id="question"></div>
+        <div id="options"></div>
+        <div class="actions"><button id="checkBtn" disabled>Check answer</button><button class="secondary" id="nextBtn" disabled>Next question →</button></div>
+        <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+      </section>
+      <section id="mistakesView" class="hidden"><h2>Mistake notebook</h2><p class="muted">Questions you answered incorrectly are saved here on this device.</p><div id="mistakeList"></div></section>
+      <section id="progressView" class="hidden"><h2>Progress</h2><p class="muted">Your practice summary on this device.</p><div id="progressDetails"></div><button class="secondary" id="resetBtn">Reset local progress</button></section>
+    </main>
+  </div>
+</div>
+<footer>BioLine prototype. Exact NCERT quotations, page numbers and historical PYQ labels must be checked against the relevant NCERT edition and reliable question papers before being marked as verified. Progress is stored locally in this browser.</footer>
+<script>
+const questions=[
+ {id:"bio-demo-01",cls:"Class XI",chapter:"Biological Classification",type:"Concept practice • not a verified PYQ",q:"Which of the following belongs to Kingdom Monera?",opts:["Amoeba","Nostoc","Paramecium","Chlamydomonas"],a:1,ref:"Class XI Biology • Biological Classification • Cyanobacteria / Kingdom Monera",line:"NCERT concept reference: Cyanobacteria are photosynthetic prokaryotes; examples include Nostoc and Anabaena.",hinglish:"Monera mein prokaryotic organisms aate hain. Nostoc ek cyanobacterium hai, isliye yeh Monera mein classify hota hai. Amoeba aur Paramecium eukaryotic protists hain; Chlamydomonas bhi a protist hai.",why:"Nostoc is a cyanobacterium and is classified under Monera."},
+ {id:"bio-demo-02",cls:"Class XI",chapter:"Cell: The Unit of Life",type:"Concept practice • not a verified PYQ",q:"The plasma membrane is best described as:",opts:["完全 freely permeable","Selectively permeable","A rigid cellulose layer","A non-living outer coat"],a:1,ref:"Class XI Biology • Cell: The Unit of Life • Plasma membrane",line:"NCERT concept reference: The plasma membrane is selectively permeable and regulates the movement of substances into and out of the cell.",hinglish:"Selectively permeable ka matlab hai membrane kuch substances ko pass hone deti hai aur kuch ko restrict karti hai. Isse cell ke andar-bahar substances ka movement regulate hota hai.",why:"The membrane controls exchange, rather than allowing every substance to pass freely."},
+ {id:"bio-demo-03",cls:"Class XI",chapter:"Plant Kingdom",type:"Concept practice • not a verified PYQ",q:"Which plant group is commonly called the amphibians of the plant kingdom?",opts:["Algae","Bryophytes","Gymnosperms","Angiosperms"],a:1,ref:"Class XI Biology • Plant Kingdom • Bryophytes",line:"NCERT concept reference: Bryophytes are called the amphibians of the plant kingdom because they require water for sexual reproduction.",hinglish:"Bryophytes zameen par grow karte hain, lekin fertilisation ke liye water zaroori hota hai. Isi dual dependence ki wajah se inhe plant kingdom ke amphibians kehte hain.",why:"Bryophytes live on land but depend on water for sexual reproduction."},
+ {id:"bio-demo-04",cls:"Class XII",chapter:"Human Reproduction",type:"Concept practice • not a verified PYQ",q:"The hormone that triggers ovulation is:",opts:["FSH","LH","Progesterone","Prolactin"],a:1,ref:"Class XII Biology • Human Reproduction • Menstrual cycle",line:"NCERT concept reference: A rapid rise in LH, called the LH surge, induces ovulation.",hinglish:"Mid-cycle mein LH ka sudden increase hota hai, jise LH surge kehte hain. Ye mature Graafian follicle se ovum release karne yani ovulation ko trigger karta hai.",why:"The LH surge is the immediate hormonal trigger for ovulation."}
+];
+let index=0,selected=null,checked=false;
+let stats=JSON.parse(localStorage.getItem("bioline-stats")||'{"attempts":0,"correct":0,"mistakes":[]}');
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem("bioline-stats",JSON.stringify(stats));renderStats()}
+function renderStats(){$("attempts").textContent=stats.attempts;$("accuracy").textContent=stats.attempts?Math.round(stats.correct/stats.attempts*100)+"%":"—";$("mistakeCount").textContent=stats.mistakes.length}
+function currentPool(){const ch=$("chapter").value;return questions.filter(q=>ch==="All"||q.chapter===ch)}
+function loadQuestion(){let pool=currentPool();if(!pool.length){$("question").textContent="No demo questions in this chapter yet.";return}if(index>=pool.length)index=0;const q=pool[index];selected=null;checked=false;$("subjectTag").textContent=q.cls+" • "+q.chapter;$("qnum").textContent=q.type;$("question").textContent=q.q;$("options").innerHTML="";
+q.opts.forEach((o,i)=>{let label=document.createElement("label");label.className="option";label.innerHTML='<input type="radio" name="answer" value="'+i+'"><span></span>';label.querySelector("span").textContent=String.fromCharCode(65+i)+". "+o;label.querySelector("input").addEventListener("change",()=>{selected=i;$("checkBtn").disabled=false});$("options").appendChild(label)});
+$("feedback").classList.add("hidden");$("checkBtn").disabled=true;$("nextBtn").disabled=true}
+function check(){if(selected===null||checked)return;checked=true;const pool=currentPool(),q=pool[index],ok=selected===q.a;stats.attempts++;if(ok)stats.correct++;else if(!stats.mistakes.some(x=>x.id===q.id)){stats.mistakes.push({...q,userAnswer:selected})}save();
+[...$("options").children].forEach((el,i)=>{if(i===q.a)el.classList.add("correct");if(i===selected&&!ok)el.classList.add("wrong");el.querySelector("input").disabled=true});
+const f=$("feedback");f.className="feedback "+(ok?"good":"bad");f.innerHTML="";
+let status=document.createElement("strong");status.textContent=ok?"Correct — keep reinforcing it.":"Not quite — this is now in your mistake notebook.";f.appendChild(status);
+let p=document.createElement("p");p.textContent="Correct answer: "+String.fromCharCode(65+q.a)+". "+q.opts[q.a];f.appendChild(p);
+let h=document.createElement("h3");h.textContent="NCERT reference";f.appendChild(h);
+let r=document.createElement("div");r.className="ref";r.textContent=q.ref+" — "+q.line;f.appendChild(r);
+let hh=document.createElement("h3");hh.textContent="Hinglish explanation";f.appendChild(hh);
+let hp=document.createElement("p");hp.textContent=q.hinglish;f.appendChild(hp);
+let ex=document.createElement("p");ex.className="small muted";ex.textContent="Why this answer: "+q.why;f.appendChild(ex);
+$("nextBtn").disabled=false;renderMistakes();renderProgress()}
+function renderMistakes(){const root=$("mistakeList");root.innerHTML="";if(!stats.mistakes.length){root.textContent="No saved mistakes yet. Answer a question incorrectly and it will appear here.";return}stats.mistakes.forEach(m=>{let d=document.createElement("div");d.className="listitem";let b=document.createElement("strong");b.textContent=m.chapter+" — "+m.q;d.appendChild(b);let p=document.createElement("p");p.className="muted small";p.textContent="Correct answer: "+m.opts[m.a]+" • NCERT: "+m.ref;d.appendChild(p);let btn=document.createElement("button");btn.className="secondary";btn.textContent="Practise this again";btn.onclick=()=>{const found=questions.findIndex(q=>q.id===m.id);if(found>=0){$("chapter").value="All";index=found;showView("practice");loadQuestion()}};d.appendChild(btn);root.appendChild(d)})}
+function renderProgress(){$("progressDetails").innerHTML="";[["Questions attempted",stats.attempts],["Correct answers",stats.correct],["Incorrect answers",stats.attempts-stats.correct],["Saved mistakes",stats.mistakes.length]].forEach(([k,v])=>{let d=document.createElement("div");d.className="listitem";d.textContent=k+": "+v;$("progressDetails").appendChild(d)})}
+function showView(v){["practice","mistakes","progress"].forEach(x=>$(x+"View").classList.toggle("hidden",x!==v));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===v));if(v==="mistakes")renderMistakes();if(v==="progress")renderProgress()}
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>showView(b.dataset.view));
+$("checkBtn").onclick=check;$("nextBtn").onclick=()=>{index++;loadQuestion()};$("chapter").onchange=()=>{index=0;loadQuestion()};
+$("resetBtn").onclick=()=>{if(confirm("Reset all BioLine progress saved on this browser?")){stats={attempts:0,correct:0,mistakes:[]};save();renderMistakes();renderProgress()}};
+renderStats();loadQuestion();renderMistakes();renderProgress();
+</script>
+</body></html>
