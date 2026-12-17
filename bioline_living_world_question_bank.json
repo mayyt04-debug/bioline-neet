@@ -1,0 +1,187 @@
+{
+  "chapter": "The Living World",
+  "class": "Class XI",
+  "question_count": 10,
+  "questions": [
+    {
+      "id": "living-01",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "Which characteristic is NOT an all-inclusive defining feature of living organisms?",
+      "options": [
+        "Metabolism",
+        "Cellular organisation",
+        "Reproduction",
+        "Ability to sense and respond to stimuli"
+      ],
+      "answer_index": 2,
+      "ncert_reference": "Class XI Biology, The Living World — What is living?",
+      "concept_reference": "Reproduction is not an all-inclusive defining feature because some living organisms do not reproduce.",
+      "hinglish_explanation": "Reproduction living organisms ki common property hai, lekin har living organism reproduce nahi karta. Isliye ise universal defining property nahi maana jaata.",
+      "why": "Some living organisms are unable to reproduce, so reproduction is not universal."
+    },
+    {
+      "id": "living-02",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "The sum total of all chemical reactions occurring in the body is called:",
+      "options": [
+        "Growth",
+        "Metabolism",
+        "Consciousness",
+        "Adaptation"
+      ],
+      "answer_index": 1,
+      "ncert_reference": "Class XI Biology, The Living World — What is living?",
+      "concept_reference": "Metabolism is the sum total of all the chemical reactions occurring in the body.",
+      "hinglish_explanation": "Body ke andar hone wali saari chemical reactions milkar metabolism kehlati hain. Ismein anabolism aur catabolism dono include hote hain.",
+      "why": "Metabolism includes the complete set of chemical reactions in an organism."
+    },
+    {
+      "id": "living-03",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "Which property is regarded as a defining feature of living organisms at the cellular level?",
+      "options": [
+        "Ability to fly",
+        "Cellular organisation",
+        "Ability to reproduce",
+        "Locomotion"
+      ],
+      "answer_index": 1,
+      "ncert_reference": "Class XI Biology, The Living World — What is living?",
+      "concept_reference": "Cellular organisation is a defining feature of living organisms.",
+      "hinglish_explanation": "Living organisms cellular organisation show karte hain. Unka body ek ya multiple cells se bana hota hai. Flying ya locomotion sab organisms mein nahi hota.",
+      "why": "All living organisms have cellular organisation, though their complexity varies."
+    },
+    {
+      "id": "living-04",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "Biodiversity refers to:",
+      "options": [
+        "Only the number of plants in an area",
+        "The variety of living organisms on Earth",
+        "Only genetic variation within humans",
+        "The number of ecosystems in a forest"
+      ],
+      "answer_index": 1,
+      "ncert_reference": "Class XI Biology, The Living World — Biodiversity",
+      "concept_reference": "Biodiversity refers to the number and types of organisms present on Earth.",
+      "hinglish_explanation": "Biodiversity ka matlab Earth par present organisms ki variety hai—plants, animals aur microorganisms jaise living forms.",
+      "why": "Biodiversity describes the variety of life forms."
+    },
+    {
+      "id": "living-05",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "The branch of science dealing with identification, nomenclature and classification of organisms is:",
+      "options": [
+        "Ecology",
+        "Taxonomy",
+        "Physiology",
+        "Anatomy"
+      ],
+      "answer_index": 1,
+      "ncert_reference": "Class XI Biology, The Living World — Taxonomy and systematics",
+      "concept_reference": "Taxonomy includes characterisation, identification, nomenclature and classification.",
+      "hinglish_explanation": "Taxonomy organisms ko identify karne, unka scientific naam dene aur classify karne se related hai. Ye terms NEET ke liye important hain.",
+      "why": "Taxonomy covers identification, naming and classification."
+    },
+    {
+      "id": "living-06",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "The term 'systematics' is derived from which Latin word?",
+      "options": [
+        "Systema",
+        "Species",
+        "Taxon",
+        "Nomen"
+      ],
+      "answer_index": 0,
+      "ncert_reference": "Class XI Biology, The Living World — Taxonomy and systematics",
+      "concept_reference": "Systematics is derived from the Latin word 'systema', meaning systematic arrangement.",
+      "hinglish_explanation": "Systematics word Latin ke 'systema' se aaya hai, jiska meaning systematic arrangement hai. Systematics organisms ki diversity aur evolutionary relationships ko bhi consider karta hai.",
+      "why": "The Latin origin given in NCERT is systema."
+    },
+    {
+      "id": "living-07",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "In binomial nomenclature, the first word represents the:",
+      "options": [
+        "Specific epithet",
+        "Family",
+        "Genus",
+        "Order"
+      ],
+      "answer_index": 2,
+      "ncert_reference": "Class XI Biology, The Living World — Nomenclature",
+      "concept_reference": "In a biological name, the first word denotes the genus and the second is the specific epithet.",
+      "hinglish_explanation": "Binomial nomenclature mein do words hote hain. First = Genus, second = specific epithet. Example: Homo sapiens mein Homo genus hai aur sapiens specific epithet.",
+      "why": "The genus name always comes first in a binomial."
+    },
+    {
+      "id": "living-08",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "Which is the correctly written scientific name format?",
+      "options": [
+        "homo Sapiens",
+        "Homo sapiens",
+        "HOMO SAPIENS",
+        "homo sapiens"
+      ],
+      "answer_index": 1,
+      "ncert_reference": "Class XI Biology, The Living World — Nomenclature",
+      "concept_reference": "The generic name begins with a capital letter; the specific epithet begins with a small letter. Printed scientific names are italicised.",
+      "hinglish_explanation": "Genus ka first letter capital hota hai aur specific epithet small letter se. Printed form mein dono words italic hote hain; handwritten form mein separately underline karte hain.",
+      "why": "Homo is capitalised and sapiens begins with a lowercase letter."
+    },
+    {
+      "id": "living-09",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "A herbarium is a collection of:",
+      "options": [
+        "Living plants in pots",
+        "Dried, pressed and preserved plant specimens",
+        "Preserved animal skeletons",
+        "Seeds stored in liquid nitrogen"
+      ],
+      "answer_index": 1,
+      "ncert_reference": "Class XI Biology, The Living World — Taxonomical aids",
+      "concept_reference": "A herbarium is a storehouse of collected plant specimens that are dried, pressed, mounted on sheets and preserved.",
+      "hinglish_explanation": "Herbarium mein plant specimens ko collect karke dry aur press kiya jaata hai, phir sheets par mount karke preserve karte hain. Ye plant identification aur study mein help karta hai.",
+      "why": "Herbarium specimens are dried, pressed and mounted plant samples."
+    },
+    {
+      "id": "living-10",
+      "class": "Class XI",
+      "chapter": "The Living World",
+      "type": "Chapter practice — original, not PYQ",
+      "question": "A taxonomic key is primarily used for:",
+      "options": [
+        "Measuring plant growth",
+        "Identifying organisms using contrasting characters",
+        "Preserving specimens",
+        "Studying metabolic reactions"
+      ],
+      "answer_index": 1,
+      "ncert_reference": "Class XI Biology, The Living World — Taxonomical aids",
+      "concept_reference": "Keys are taxonomical aids used for identification, based on contrasting characters.",
+      "hinglish_explanation": "Key mein contrasting characters ke pairs diye hote hain. In alternatives ko choose karke organism ki identity determine karte hain.",
+      "why": "Keys guide identification through pairs of contrasting characters."
+    }
+  ]
+}
